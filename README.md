@@ -23,7 +23,10 @@ An interactive Python simulation for **Delta Modulation (DM)** and **Adaptive De
 
 ## Quickstart
 ```bash
-git clone <your-repo-url>
+git clone https://github.com/nischith-bv/delta-modulation-adm.git
+cd delta-modulation-adm
+pip install -r requirements.txt
+python "src/aba dc sf2.py"
 cd delta-modulation-adm
 pip install -r requirements.txt
 python "src/aba dc sf2.py"
