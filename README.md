@@ -7,6 +7,10 @@ An interactive Python simulation for **Delta Modulation (DM)** and **Adaptive De
 - **Distortion Classification:** Visually and analytically separates **slope overload distortion** from **granular noise**.
 - **Snap to Analytical $\Delta_{\text{crit}}$:** Automatically sets the critical step size threshold to avoid slope overload for the current signal parameters.
 - **Reconstruction Filtering:** Uses a Butterworth low-pass filter (`scipy.signal.butter` / `filtfilt`) to reconstruct and compare the demodulated output.
+## Output Dashboard
+![DM Interactive Dashboard](plots/dm_dashboard.png)
+
+*Live simulation showing $f_m = 5.0\text{ Hz}$, $A_m = 1.0\text{ V}$, $f_s = 400\text{ Hz}$, and $\delta = 0.080\text{ V}$ (just above the analytical critical threshold $\delta_{\text{crit}} = 0.0785\text{ V}$, achieving **26.3 dB SNR** with no slope overload).*
 
 ## Quick Concept Recap (DM vs. ADM)
 | Feature | Delta Modulation (DM) | Adaptive Delta Modulation (ADM) |
